@@ -1,0 +1,1 @@
+This is a Waffle documentation. Here we have the knowledge about used algorithms, protocols and the logic.
